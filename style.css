@@ -753,7 +753,7 @@ html, body {
     margin: 0;
     color: #f5f1e9;
     font-family: "Simply Olive", Georgia, serif;
-    font-size: clamp(48px, 9vw, 112px);
+    font-size: clamp(17px, 2.2vw, 25px);
     font-weight: normal;
     line-height: 1.05;
     letter-spacing: .025em;
@@ -941,10 +941,6 @@ html, body {
         width: min(84vw, 560px);
         max-height: 18vh;
         margin-bottom: 48px;
-    }
-    .coming-soon h1 {
-        font-size: 16px;
-        letter-spacing: .24em;
     }
     .coming-soon-subtitle {
         max-width: 290px;

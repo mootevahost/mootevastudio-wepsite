@@ -965,3 +965,14 @@ html, body {
         margin: 0 auto 24px;
     }
 }
+
+
+/* Final explicit Coming Soon typography */
+#comingSoon .coming-soon-content h1 {
+    font-family: "Simply Olive", Georgia, serif !important;
+    font-size: clamp(17px, 2.2vw, 25px) !important;
+    font-weight: normal !important;
+    letter-spacing: .025em !important;
+    line-height: 1.05 !important;
+    text-transform: none !important;
+}

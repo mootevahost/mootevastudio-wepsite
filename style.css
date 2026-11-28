@@ -900,7 +900,7 @@ html, body {
     filter: drop-shadow(0 0 30px rgba(255,255,255,.035));
 }
 .coming-soon h1 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Simply Olive", Georgia, serif;
     font-size: clamp(17px, 2.2vw, 25px);
     font-weight: 400;
     letter-spacing: .34em;

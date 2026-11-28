@@ -900,11 +900,13 @@ html, body {
     filter: drop-shadow(0 0 30px rgba(255,255,255,.035));
 }
 .coming-soon h1 {
+    margin: 0;
+    color: #f5f1e9;
     font-family: "Simply Olive", Georgia, serif;
-    font-size: clamp(17px, 2.2vw, 25px);
-    font-weight: 400;
-    letter-spacing: .34em;
-    text-transform: uppercase;
+    font-size: clamp(48px, 9vw, 112px);
+    font-weight: normal;
+    line-height: 1.05;
+    letter-spacing: .025em;
 }
 .coming-soon h1 span {
     color: #d77c42;

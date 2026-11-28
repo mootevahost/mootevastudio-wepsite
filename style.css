@@ -970,7 +970,7 @@ html, body {
 /* Final explicit Coming Soon typography */
 #comingSoon .coming-soon-content h1 {
     font-family: "Simply Olive", Georgia, serif !important;
-    font-size: clamp(96px, 16vw, 224px) !important;
+    font-size: clamp(72px, 9vw, 144px) !important;
     font-weight: normal !important;
     letter-spacing: .025em !important;
     line-height: 1.05 !important;
@@ -979,6 +979,6 @@ html, body {
 
 @media (max-width: 600px) {
     #comingSoon .coming-soon-content h1 {
-        font-size: clamp(80px, 20vw, 128px) !important;
+        font-size: clamp(48px, 12vw, 76px) !important;
     }
 }

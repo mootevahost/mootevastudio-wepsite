@@ -982,3 +982,34 @@ html, body {
         font-size: clamp(48px, 11vw, 64px) !important;
     }
 }
+
+
+/* Text wordmark replacing the logo image; keep the same compact position */
+#comingSoon .coming-soon-wordmark {
+    display: block;
+    margin: 0 auto 26px;
+    color: #f5f1e9;
+    font-family: "Simply Olive", Georgia, serif;
+    font-size: clamp(22px, 2.2vw, 30px);
+    font-weight: normal;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+
+/* Gentle loading bounce: maximum lift is about half the height of a lowercase n */
+#comingSoon .coming-soon-dot {
+    display: inline-block;
+    transform-origin: center bottom;
+    animation: coming-soon-dot-bounce 1.15s ease-in-out infinite;
+}
+
+@keyframes coming-soon-dot-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-0.25em); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #comingSoon .coming-soon-dot {
+        animation: none;
+    }
+}
